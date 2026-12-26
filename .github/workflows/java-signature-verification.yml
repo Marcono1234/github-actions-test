@@ -11,7 +11,9 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+          force-download: true
           verify-signature: true
+          # Key from https://www.ietf.org/archive/id/draft-bre-openpgp-samples-01.html
           verify-signature-public-key: |
             -----BEGIN PGP PUBLIC KEY BLOCK-----
             mDMEXEcE6RYJKwYBBAHaRw8BAQdArjWwk3FAqyiFbFBKT4TzXcVBqPTB3gmzlC/U
